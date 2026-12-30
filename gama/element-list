@@ -1,5 +1,9 @@
 com.saicone.gama.annotation
+com.saicone.gama.io
+com.saicone.gama.ref
 com.saicone.gama.util
 com.saicone.gama.util.concurrent
 com.saicone.gama.util.function
 com.saicone.gama.util.jar
+com.saicone.gama.util.logging
+com.saicone.gama.util.zip
